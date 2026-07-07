@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-variant": "#262626",
+                        "inverse-surface": "#f9f9f9",
+                        "on-primary-fixed": "#000000",
+                        "surface-container-highest": "#262626",
+                        "on-secondary-container": "#e9cdff",
+                        "on-tertiary-fixed": "#300038",
+                        "on-background": "#ffffff",
+                        "on-primary-fixed-variant": "#0e009d",
+                        "inverse-primary": "#494bd7",
+                        "secondary": "#c180ff",
+                        "on-error": "#490013",
+                        "error": "#ff6e84",
+                        "on-secondary": "#33005b",
+                        "on-error-container": "#ffb2b9",
+                        "surface-container-lowest": "#000000",
+                        "on-surface": "#ffffff",
+                        "primary": "#a3a6ff",
+                        "error-dim": "#d73357",
+                        "on-tertiary-container": "#19001e",
+                        "surface-container-high": "#1f1f1f",
+                        "tertiary-dim": "#ec63ff",
+                        "primary-fixed-dim": "#8387ff",
+                        "primary-container": "#9396ff",
+                        "outline": "#757575",
+                        "surface-container-low": "#131313",
+                        "tertiary-fixed-dim": "#ef6eff",
+                        "surface-bright": "#2c2c2c",
+                        "primary-dim": "#6063ee",
+                        "inverse-on-surface": "#555555",
+                        "tertiary-container": "#de4bf4",
+                        "surface-tint": "#a3a6ff",
+                        "surface": "#0e0e0e",
+                        "surface-container": "#191919",
+                        "background": "#0e0e0e",
+                        "on-primary-container": "#0a0081",
+                        "tertiary": "#ec63ff",
+                        "surface-dim": "#0e0e0e",
+                        "secondary-dim": "#9c48ea",
+                        "on-tertiary-fixed-variant": "#660075",
+                        "on-secondary-fixed": "#4f0089",
+                        "on-tertiary": "#3d0047",
+                        "error-container": "#a70138",
+                        "secondary-fixed": "#e5c6ff",
+                        "outline-variant": "#484848",
+                        "on-primary": "#0f00a4",
+                        "tertiary-fixed": "#f487ff",
+                        "secondary-container": "#6f00be",
+                        "primary-fixed": "#9396ff",
+                        "on-secondary-fixed-variant": "#7511c3",
+                        "secondary-fixed-dim": "#dbb4ff",
+                        "on-surface-variant": "#ababab"
+                    },
+                    fontFamily: {
+                        "headline": ["Be Vietnam Pro"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .waveform-bar {
+            width: 4px;
+            background-color: #a3a6ff;
+            border-radius: 2px;
+            margin: 0 2px;
+        }
+        /* Custom height for listening states as animation/JS is restricted */
+        .bar-1 { height: 12px; }
+        .bar-2 { height: 28px; }
+        .bar-3 { height: 42px; }
+        .bar-4 { height: 20px; }
+        .bar-5 { height: 35px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body overflow-hidden">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-md shadow-[0_32px_32px_rgba(99,102,241,0.04)]">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User" data-alt="Close up portrait of a stylish young Vietnamese professional in a modern dark studio setting with subtle blue rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY0yDes_pEu5s3tVnLfp6cEwtBTNBcURDvEWIleGf27QwvKdKg5bH55oi1p6QFz2QjKQB2eV49tnjMoaa_2WILuYulfCHXSe8x9mQheGfDmwCFkq9P5NYfYmvnzpxkqteH-XyuNJ_xzcpJVwa2gRxw8_ocZR7XBpxh0cPkshtDcWg4d5q5xKoq_dDeFcpe9tieAa2P0kUnCTSG4fHw7VOVwQvJdyjFEpGeFpVdiw4GUHqabla9vpqpoR2tC5sq4zzOkvHaNMhHNLW5"/>
+</div>
+<span class="font-['Be_Vietnam_Pro'] tracking-tight text-white font-bold text-xl tracking-tighter">Chi Tiêu</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-white">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas (Blurred Background State) -->
+<main class="relative h-screen w-full pt-16 pb-24 overflow-hidden">
+<!-- Background Layer: Dashboard Content (Blurred) -->
+<div class="px-6 space-y-8 blur-lg opacity-30 grayscale transition-all duration-700">
+<div class="space-y-2">
+<p class="text-on-surface-variant text-[10px] uppercase tracking-[0.1em] font-medium">Tổng quan tháng 10</p>
+<h1 class="text-4xl font-extrabold tracking-tight text-white">12.450.000đ</h1>
+</div>
+<!-- Bento Grid Section -->
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 p-5 bg-surface-container rounded-xl">
+<div class="h-32 w-full bg-surface-container-highest rounded-lg"></div>
+</div>
+<div class="p-5 bg-surface-container rounded-xl">
+<div class="h-16 w-full bg-surface-container-highest rounded-lg"></div>
+</div>
+<div class="p-5 bg-surface-container rounded-xl">
+<div class="h-16 w-full bg-surface-container-highest rounded-lg"></div>
+</div>
+</div>
+</div>
+<!-- Listening Overlay Layer (Focused) -->
+<div class="absolute inset-0 z-40 flex flex-col items-center justify-center bg-background/40 backdrop-blur-[2px]">
+<!-- Live Transcript Display -->
+<div class="max-w-md px-8 text-center mb-16 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20">
+<span class="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_8px_#a3a6ff]"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">Đang lắng nghe</span>
+</div>
+<h2 class="text-2xl font-semibold leading-relaxed tracking-tight text-white drop-shadow-sm">
+                    "ăn sáng phở bò <span class="text-primary font-bold">45 ngàn</span> trưa nay..."
+                </h2>
+<p class="text-on-surface-variant/60 text-sm italic">Hãy tiếp tục nói để thêm chi tiêu...</p>
+</div>
+<!-- Kinetic Mic & Waveform Button -->
+<div class="relative flex flex-col items-center">
+<!-- Outer Glow Orbits -->
+<div class="absolute -inset-12 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -inset-4 bg-primary/10 rounded-full blur-xl"></div>
+<!-- Main CTA Button -->
+<button class="relative w-24 h-24 rounded-full bg-gradient-to-br from-primary to-primary-dim shadow-[0_0_50px_rgba(163,166,255,0.3)] flex items-center justify-center active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-primary text-4xl" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+<!-- Waveform Visualizer -->
+<div class="mt-12 flex items-center justify-center h-12 gap-0.5">
+<div class="waveform-bar bar-1"></div>
+<div class="waveform-bar bar-2"></div>
+<div class="waveform-bar bar-4"></div>
+<div class="waveform-bar bar-3"></div>
+<div class="waveform-bar bar-5"></div>
+<div class="waveform-bar bar-2"></div>
+<div class="waveform-bar bar-4"></div>
+<div class="waveform-bar bar-1"></div>
+<div class="waveform-bar bar-3"></div>
+<div class="waveform-bar bar-2"></div>
+</div>
+</div>
+</div>
+<!-- Active Context Feedback (Ghost Label) -->
+<div class="absolute bottom-32 left-0 w-full flex justify-center z-50">
+<div class="bg-surface-container-highest/80 backdrop-blur-md px-4 py-2 rounded-full border border-white/5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm">restaurant</span>
+<span class="text-xs font-medium text-white/90">Phân loại: Ăn uống</span>
+</div>
+</div>
+</main>
+<!-- Navigation Shell Anchor -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center pb-6 pt-3 px-4 bg-[#0e0e0e]/60 backdrop-blur-md border-t border-white/5 z-50">
+<!-- Home Tab (Active) -->
+<a class="flex flex-col items-center justify-center text-indigo-400 bg-indigo-500/10 rounded-xl px-4 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Be_Vietnam_Pro'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Trang chủ</span>
+</a>
+<!-- History Tab -->
+<a class="flex flex-col items-center justify-center text-[#ababab] px-4 py-1 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Be_Vietnam_Pro'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Lịch sử</span>
+</a>
+<!-- Stats Tab -->
+<a class="flex flex-col items-center justify-center text-[#ababab] px-4 py-1 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-['Be_Vietnam_Pro'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Thống kê</span>
+</a>
+</nav>
+<!-- Voice Control Floating Context Menu (Kinetic Detail) -->
+<div class="fixed top-24 right-6 flex flex-col gap-3 z-50 opacity-80">
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-white transition-colors">
+<span class="material-symbols-outlined text-xl">language</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-white transition-colors">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+</body></html>

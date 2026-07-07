@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#262626",
+              "inverse-surface": "#f9f9f9",
+              "on-primary-fixed": "#000000",
+              "surface-container-highest": "#262626",
+              "on-secondary-container": "#e9cdff",
+              "on-tertiary-fixed": "#300038",
+              "on-background": "#ffffff",
+              "on-primary-fixed-variant": "#0e009d",
+              "inverse-primary": "#494bd7",
+              "secondary": "#c180ff",
+              "on-error": "#490013",
+              "error": "#ff6e84",
+              "on-secondary": "#33005b",
+              "on-error-container": "#ffb2b9",
+              "surface-container-lowest": "#000000",
+              "on-surface": "#ffffff",
+              "primary": "#a3a6ff",
+              "error-dim": "#d73357",
+              "on-tertiary-container": "#19001e",
+              "surface-container-high": "#1f1f1f",
+              "tertiary-dim": "#ec63ff",
+              "primary-fixed-dim": "#8387ff",
+              "primary-container": "#9396ff",
+              "outline": "#757575",
+              "surface-container-low": "#131313",
+              "tertiary-fixed-dim": "#ef6eff",
+              "surface-bright": "#2c2c2c",
+              "primary-dim": "#6063ee",
+              "inverse-on-surface": "#555555",
+              "tertiary-container": "#de4bf4",
+              "surface-tint": "#a3a6ff",
+              "surface": "#0e0e0e",
+              "surface-container": "#191919",
+              "background": "#0e0e0e",
+              "on-primary-container": "#0a0081",
+              "tertiary": "#ec63ff",
+              "surface-dim": "#0e0e0e",
+              "secondary-dim": "#9c48ea",
+              "on-tertiary-fixed-variant": "#660075",
+              "on-secondary-fixed": "#4f0089",
+              "on-tertiary": "#3d0047",
+              "error-container": "#a70138",
+              "secondary-fixed": "#e5c6ff",
+              "outline-variant": "#484848",
+              "on-primary": "#0f00a4",
+              "tertiary-fixed": "#f487ff",
+              "secondary-container": "#6f00be",
+              "primary-fixed": "#9396ff",
+              "on-secondary-fixed-variant": "#7511c3",
+              "secondary-fixed-dim": "#dbb4ff",
+              "on-surface-variant": "#ababab"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "12px", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Be Vietnam Pro', sans-serif;
+        background-color: #0e0e0e;
+        color: #ffffff;
+        -webkit-font-smoothing: antialiased;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      .glass-panel {
+        background: rgba(14, 14, 14, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .primary-gradient {
+        background: linear-gradient(135deg, #a3a6ff 0%, #6063ee 100%);
+      }
+      .mask-gradient {
+        -webkit-mask-image: linear-gradient(to bottom, black 0%, transparent 100%);
+        mask-image: linear-gradient(to bottom, black 0%, transparent 100%);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary/30 min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-md flex justify-between items-center px-6 h-16 shadow-[0_32px_32px_rgba(99,102,241,0.04)]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/20">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7V-0NivqpsR6U4Ns5jLGvYXTYYVOpfecjJNKSDwjAnqJ7TQ-vpYfq-inkdUuTbBRo9DmWZefVhD30LPN0n6lyLuOG_E3wTO0tKMcNHd8L6CyDejzbhI9dPJHLvXHHm3FJi76Krjuokh5OUB1idYFD0mMIPq1BE2t--ESAUXqpuHpImPopGaNnJ6E8E_rYykMikp2I80mPO1CcXavLoc73bKscZq0EyhvXlUny7_EYTFgY81zIshofyCDGmD3OPs9dNRn4Ba62MmuL"/>
+</div>
+<h1 class="text-xl font-bold tracking-tighter text-white font-headline">Chi Tiêu</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-white">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-20 pb-32 px-6 max-w-md mx-auto">
+<div class="flex flex-col gap-6">
+<!-- Header Section -->
+<div class="flex items-center justify-between">
+<div>
+<h2 class="text-2xl font-bold tracking-tight text-white">Chỉnh sửa</h2>
+<p class="text-[10px] text-on-surface-variant mt-0.5 uppercase tracking-[0.15em] font-medium">Giao dịch #TXN-9402</p>
+</div>
+<button class="w-10 h-10 flex items-center justify-center bg-surface-container rounded-full text-on-surface-variant hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<!-- Transaction Type Toggle -->
+<div class="bg-surface-container-lowest p-1 rounded-xl flex w-full ring-1 ring-white/5">
+<button class="flex-1 py-2.5 px-4 rounded-lg text-xs font-bold transition-all primary-gradient text-on-primary">
+                    Chi tiêu
+                </button>
+<button class="flex-1 py-2.5 px-4 rounded-lg text-xs font-bold transition-all text-on-surface-variant hover:text-white">
+                    Thu nhập
+                </button>
+</div>
+<!-- Form Container -->
+<div class="flex flex-col gap-4">
+<!-- Amount Input -->
+<div class="flex flex-col gap-1.5">
+<label class="text-[10px] uppercase tracking-[0.1em] font-bold text-on-surface-variant ml-1 opacity-70">Số tiền</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none text-3xl font-bold tracking-tight text-white placeholder:text-surface-variant focus:ring-1 focus:ring-primary/40 rounded-xl py-5 px-5 transition-all" type="text" value="1.250.000"/>
+<span class="absolute right-5 top-1/2 -translate-y-1/2 text-sm font-bold text-on-surface-variant/40">VND</span>
+</div>
+</div>
+<!-- Fields Grid -->
+<div class="grid grid-cols-1 gap-3">
+<!-- Category -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center justify-between group hover:bg-surface-bright transition-all cursor-pointer border border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-wider text-on-surface-variant font-bold">Danh mục</p>
+<p class="text-sm font-semibold text-white">Ăn uống</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">chevron_right</span>
+</div>
+<!-- Date -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center justify-between group hover:bg-surface-bright transition-all cursor-pointer border border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-wider text-on-surface-variant font-bold">Ngày thực hiện</p>
+<p class="text-sm font-semibold text-white">24 Th10, 2023</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">event</span>
+</div>
+<!-- Merchant -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col gap-1 hover:bg-surface-bright transition-all border border-white/5">
+<label class="text-[10px] uppercase tracking-wider text-on-surface-variant font-bold">Đơn vị / Cửa hàng</label>
+<input class="bg-transparent border-none p-0 text-sm font-semibold text-white focus:ring-0 placeholder:text-surface-variant w-full" type="text" value="The Coffee House"/>
+</div>
+<!-- Notes -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col gap-1 hover:bg-surface-bright transition-all border border-white/5">
+<label class="text-[10px] uppercase tracking-wider text-on-surface-variant font-bold">Ghi chú</label>
+<textarea class="bg-transparent border-none p-0 text-[13px] text-on-surface-variant focus:ring-0 placeholder:text-surface-variant w-full resize-none leading-relaxed" rows="2">Gặp đối tác thảo luận dự án mới. Thanh toán bằng thẻ tín dụng.</textarea>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3 mt-4">
+<button class="w-full py-4 rounded-xl primary-gradient text-on-primary font-bold text-sm shadow-lg shadow-primary/10 active:scale-[0.98] transition-all">
+                        Lưu thay đổi
+                    </button>
+<button class="w-full py-4 rounded-xl bg-surface-container border border-error/20 text-error font-semibold text-sm flex items-center justify-center gap-2 hover:bg-error/5 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-base">delete</span>
+                        Xóa giao dịch
+                    </button>
+</div>
+</div>
+<!-- Decorative Image -->
+<div class="mt-4 opacity-20 grayscale pointer-events-none select-none">
+<img class="w-full h-24 object-cover rounded-2xl mask-gradient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2I9UWUEgxke4lis-82XCtdpZIId9ci8_HrLR5d9huiZEulWyomyZEyPZcOH6PnSoyaTP1I5DEltoCtXdLpzR49_lAtj-ircANvfVWLY0paS2dNB4yNPi8_ImvxO6OmDFhS3X-NeekMlH2Md1uj7W7caDuvoJZ0qGi1M9LHsZzoOfCIEWENasXCIZWoD_5eZjAh5_OU7RQ0k644YsZKoYA4KkwyiKt0rTjpA9F47NiiCQmzUap7rw_nPu0lmJ6F6TDMPX_3F5097oK"/>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center pb-6 pt-3 px-4 bg-[#0e0e0e]/60 backdrop-blur-md z-50 border-t border-white/5">
+<a class="flex flex-col items-center justify-center text-[#ababab] px-4 py-1 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Be_Vietnam_Pro'] text-[10px] uppercase tracking-[0.05em] font-medium">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-indigo-400 bg-indigo-500/10 rounded-xl px-4 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Be_Vietnam_Pro'] text-[10px] uppercase tracking-[0.05em] font-medium">Lịch sử</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ababab] px-4 py-1 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">leaderboard</span>
+<span class="font-['Be_Vietnam_Pro'] text-[10px] uppercase tracking-[0.05em] font-medium">Thống kê</span>
+</a>
+</nav>
+</body></html>
